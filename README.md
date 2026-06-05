@@ -11,6 +11,7 @@ Published at:
 | File              | Purpose                                                          |
 | ----------------- | ---------------------------------------------------------------- |
 | `index.html`      | Single-page site (about, speakers, program, registration, etc.). |
+| `hotel.html`      | Conference Hotel room-block details and booking link.            |
 | `style.css`       | Stylesheet.                                                      |
 | `.nojekyll`       | Tells GitHub Pages to serve files as-is (no Jekyll build).       |
 | `create-form.gs`  | Google Apps Script that creates the registration Google Form.    |
