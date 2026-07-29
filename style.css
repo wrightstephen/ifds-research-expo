@@ -184,6 +184,74 @@ ul.committee li {
 }
 ul.committee li:last-child { border-bottom: none; }
 
+/* ---- Schedule tables ---- */
+
+.day-heading {
+  color: var(--purple);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 .15rem;
+}
+.day-heading .day-summary {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  font-style: italic;
+  font-size: .95rem;
+  margin-top: .15rem;
+}
+
+table.schedule {
+  width: 100%;
+  border-collapse: collapse;
+  margin: .5rem 0 1.25rem;
+  font-size: .95rem;
+}
+table.schedule th,
+table.schedule td {
+  padding: .55rem .7rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+  text-align: left;
+}
+table.schedule thead th {
+  background: var(--band);
+  color: var(--purple);
+  font-weight: 700;
+  border-bottom: 2px solid var(--purple);
+}
+table.schedule .col-time    { width: 15%; white-space: nowrap; }
+table.schedule .col-item    { width: 26%; }
+table.schedule .col-speaker { width: 59%; }
+table.schedule tr.plenary td {
+  background: #f6f3fb;
+}
+table.schedule tr.break td {
+  background: var(--band);
+  font-style: italic;
+  color: var(--muted);
+}
+table.schedule .talk-title  { font-style: italic; }
+table.schedule .affil       { color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 700px) {
+  table.schedule, table.schedule thead, table.schedule tbody,
+  table.schedule tr, table.schedule th, table.schedule td {
+    display: block;
+    width: 100% !important;
+  }
+  table.schedule thead { display: none; }
+  table.schedule tr {
+    border-bottom: 1px solid var(--rule);
+    padding: .5rem 0;
+  }
+  table.schedule td {
+    border-bottom: none;
+    padding: .2rem .3rem;
+  }
+  table.schedule .col-time { font-weight: 700; color: var(--purple); }
+}
+
 /* ---- Footer ---- */
 
 .site-footer {
